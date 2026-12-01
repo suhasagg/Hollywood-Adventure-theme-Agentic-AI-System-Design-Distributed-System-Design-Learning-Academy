@@ -1,0 +1,371 @@
+{
+  "reviewed": {
+    "NovaCart-AIAssistant": [
+      "README.md",
+      "src/graph.py",
+      "src/state.py"
+    ],
+    "AgentShield-Ethereum-Security-Runtime-for-Autonomous-AI-Agents": [
+      "README.md"
+    ],
+    "RestakePilot-AI": [
+      "README.md"
+    ],
+    "VectorFi": [
+      "README.md"
+    ],
+    "CineVerse-Agentic-Entertainment-OS": [
+      "README.md",
+      "docs/ARCHITECTURE.md"
+    ],
+    "Microsoft-Agent-Tool-Fabric": [
+      "README.md",
+      "app/discovery.py",
+      "app/registry.py"
+    ],
+    "ragtrust-zero-trust-provenance-runtime": [
+      "README.md"
+    ],
+    "google-agent-memory-context-fabric-v2": [
+      "README.md"
+    ],
+    "Durable-AI-Workflow-Automation-Engine": [
+      "README.md"
+    ],
+    "metamuse-studio": [
+      "README.md"
+    ],
+    "AgentGuard-AI-Agent-Runtime-EDR-Autonomous-SOC": [
+      "README.md"
+    ],
+    "Enterprise-LLM-Gateway-AI-Control-Plane": [
+      "README.md"
+    ]
+  },
+  "missions": [
+    {
+      "title": "Typed LangGraph state",
+      "related_repositories": [
+        "NovaCart-AIAssistant",
+        "enterprise-multi-agent-ai-platform",
+        "agent-framework"
+      ]
+    },
+    {
+      "title": "Fan-out and barrier joins",
+      "related_repositories": [
+        "NovaCart-AIAssistant",
+        "CineVerse-Agentic-Entertainment-OS",
+        "Magentic-One-Agent-Prototype",
+        "Multi_Agent_Travel_Planner"
+      ]
+    },
+    {
+      "title": "Evaluator feedback loop",
+      "related_repositories": [
+        "NovaCart-AIAssistant",
+        "LLM-Agent-Evaluation-Platform",
+        "ecommerce-agent-observability-evaluation"
+      ]
+    },
+    {
+      "title": "Interrupt and resume",
+      "related_repositories": [
+        "metamuse-studio",
+        "NovaCart-AIAssistant",
+        "Microsoft-Copilot-Studio-Prototype",
+        "HomeFix-AI-Voice-Enabled-Multi-Agent-Home-Services-Assistant"
+      ]
+    },
+    {
+      "title": "Multi-domain creative graphs",
+      "related_repositories": [
+        "CineVerse-Agentic-Entertainment-OS",
+        "CineVerse2.0",
+        "LifeCanvas-OS",
+        "LifeCanvasOS",
+        "lifecanvas-studio",
+        "Meta-Muse-Prototype"
+      ]
+    },
+    {
+      "title": "Orchestrators and task plans",
+      "related_repositories": [
+        "Workflow-Compiler-Muse-Orchestration-Platform",
+        "Meta-Enterprise-Agent-Platform-Business-Agent-Runtime",
+        "Rover-style-Newsroom-Agent-Orchestrator",
+        "Gemini-Spark-Prototype",
+        "meta-business-agent"
+      ]
+    },
+    {
+      "title": "Embedding and ingestion",
+      "related_repositories": [
+        "VectorFi",
+        "Production-Agentic-RAG-Platform",
+        "SupportDesk_RAG",
+        "SupplyChain-RAG-Workshop"
+      ]
+    },
+    {
+      "title": "Hybrid retrieval and ranking",
+      "related_repositories": [
+        "VectorFi",
+        "Hybrid_Product_Search_Agent",
+        "AI-Finance-Assistant",
+        "AI-Driven-Legal-Document-Analyzer"
+      ]
+    },
+    {
+      "title": "Knowledge provenance",
+      "related_repositories": [
+        "ragtrust-zero-trust-provenance-runtime",
+        "Production-Agentic-RAG-Platform"
+      ]
+    },
+    {
+      "title": "Six-layer agent memory",
+      "related_repositories": [
+        "metamuse-studio",
+        "CineVerse-Agentic-Entertainment-OS",
+        "Agent-Memory-Server",
+        "google-agent-memory-context-fabric",
+        "google-agent-memory-context-fabric-v2"
+      ]
+    },
+    {
+      "title": "Deep research agents",
+      "related_repositories": [
+        "NVIDIA-AI-Q-Enterprise-Deep-Research-Platform",
+        "nvidia-aiq-prototype",
+        "Rover-style-Newsroom-Agent-Orchestrator",
+        "AI-Content-Marketing-Assistant"
+      ]
+    },
+    {
+      "title": "RAG evaluation and adaptation",
+      "related_repositories": [
+        "Domain_Specific_Healthcare_Finetuned_Agent",
+        "Production_Ready_Fintech_Support_Agent",
+        "AI-Powered-Patient-Assistant-Healthcare",
+        "AI-Driven-Legal-Document-Analyzer"
+      ]
+    },
+    {
+      "title": "Tool registry and discovery",
+      "related_repositories": [
+        "Microsoft-Agent-Tool-Fabric",
+        "Agent-Tool-Discovery-Semantic-Router",
+        "mcp-tool-discovery-routing-engine",
+        "foundry-enterprise-agent-toolbox"
+      ]
+    },
+    {
+      "title": "MCP contract and gateways",
+      "related_repositories": [
+        "Enterprise-MCP-Gateway",
+        "adobe-aep-enterprise-mcp-gateway",
+        "work-iq-mcp-enterprise-workplace-agent",
+        "Connector-Gateway",
+        "muse-universal-api-connector"
+      ]
+    },
+    {
+      "title": "Agent-to-agent interoperability",
+      "related_repositories": [
+        "adobe-agent-to-agent-interop-gateway",
+        "Google-Enterprise-Agent-Control-Plane-Universal-Agent-Gateway",
+        "Microsoft-Agent-Tool-Fabric",
+        "microsoft-foundry-agents",
+        "adobe-aep-enterprise-mcp-gateway"
+      ]
+    },
+    {
+      "title": "Computer-use agents",
+      "related_repositories": [
+        "windows365-computer-use-agent",
+        "amazon-nova-act-prototype",
+        "Claude-Code-Prototype",
+        "google-antigravity-autonomous-software-engineering-platform"
+      ]
+    },
+    {
+      "title": "Connector workflow and approvals",
+      "related_repositories": [
+        "metamuse-studio",
+        "AI-Powered-Email-Assistant",
+        "AI-Call-Center-Assistant",
+        "ai-workflow-automation-assistant",
+        "HomeFix-AI-Voice-Enabled-Multi-Agent-Home-Services-Assistant"
+      ]
+    },
+    {
+      "title": "Enterprise agent routing",
+      "related_repositories": [
+        "adobe-aep-agent-orchestrator-prototype",
+        "adobe-cx-enterprise-coworker-runtime",
+        "adobe-audience-agent",
+        "adobe-journey-agent",
+        "adobe-journey-simulation-engine",
+        "Microsoft-Copilot-Studio-Prototype"
+      ]
+    },
+    {
+      "title": "Durable workflow replay",
+      "related_repositories": [
+        "Durable-AI-Workflow-Automation-Engine",
+        "Workflow-Compiler-Muse-Orchestration-Platform"
+      ]
+    },
+    {
+      "title": "Saga and compensation",
+      "related_repositories": [
+        "Durable-AI-Workflow-Automation-Engine",
+        "ai-workflow-automation-assistant",
+        "AI-Supply-Chain-Optimization-Assistant"
+      ]
+    },
+    {
+      "title": "LLM gateway routing",
+      "related_repositories": [
+        "Enterprise-LLM-Gateway-AI-Control-Plane",
+        "Google-Enterprise-Agent-Control-Plane-Universal-Agent-Gateway",
+        "Microsoft-Agent-Tool-Fabric"
+      ]
+    },
+    {
+      "title": "Backpressure and per-tool budgets",
+      "related_repositories": [
+        "Enterprise-LLM-Gateway-AI-Control-Plane",
+        "agent-framework",
+        "distributed-sql-agent-runtime"
+      ]
+    },
+    {
+      "title": "Observability and SRE agents",
+      "related_repositories": [
+        "agentic-ai-sre-incident-commander",
+        "AI-Powered-DevOps-Assistant",
+        "ecommerce-agent-observability-evaluation",
+        "Autonomous-Software-Engineering-Agent"
+      ]
+    },
+    {
+      "title": "Autonomous coding agents",
+      "related_repositories": [
+        "NVIDIA-Autonomous-AI-Engineer-Platform",
+        "google-antigravity-autonomous-software-engineering-platform",
+        "Claude-Code-Prototype",
+        "Autonomous-Software-Engineering-Agent",
+        "AI-Powered-Security-Auditor",
+        "AI-Powered-DevOps-Assistant"
+      ]
+    },
+    {
+      "title": "Zero-trust tool enforcement",
+      "related_repositories": [
+        "Agent-Zero-Trust-Security-Control-Plane",
+        "Agent-Security-Control-Plane",
+        "agent-permission-firewall",
+        "MCP-Security-Permission-Firewall",
+        "AI-Agent-Security-Governance-Platform"
+      ]
+    },
+    {
+      "title": "Agent runtime EDR",
+      "related_repositories": [
+        "AgentGuard-AI-Agent-Runtime-EDR-Autonomous-SOC",
+        "AI-Powered-Security-Auditor"
+      ]
+    },
+    {
+      "title": "Prompt injection and confused deputy",
+      "related_repositories": [
+        "ragtrust-zero-trust-provenance-runtime",
+        "AgentGuard-AI-Agent-Runtime-EDR-Autonomous-SOC",
+        "MCP-Security-Permission-Firewall",
+        "AgentShield-Ethereum-Security-Runtime-for-Autonomous-AI-Agents"
+      ]
+    },
+    {
+      "title": "Identity and delegated capability",
+      "related_repositories": [
+        "decentralized-agent-identity-capability-runtime",
+        "AgentShield-Ethereum-Security-Runtime-for-Autonomous-AI-Agents",
+        "Agent-Zero-Trust-Security-Control-Plane"
+      ]
+    },
+    {
+      "title": "Tenant isolation and audit",
+      "related_repositories": [
+        "Agent-Zero-Trust-Security-Control-Plane",
+        "Google-Enterprise-Agent-Control-Plane-Universal-Agent-Gateway",
+        "google-agent-memory-context-fabric-v2",
+        "distributed-sql-agent-runtime"
+      ]
+    },
+    {
+      "title": "Security evaluation and red teaming",
+      "related_repositories": [
+        "LLM-Agent-Evaluation-Platform",
+        "AI-Agent-Security-Governance-Platform",
+        "AgentGuard-AI-Agent-Runtime-EDR-Autonomous-SOC"
+      ]
+    },
+    {
+      "title": "DeFi telemetry and risk",
+      "related_repositories": [
+        "RestakePilot-AI",
+        "AI-Powered-DeFi-Yield-Optimizer-DeFAI",
+        "VectorFi",
+        "AI-Finance-Assistant"
+      ]
+    },
+    {
+      "title": "Ethereum intent verification",
+      "related_repositories": [
+        "AgentShield-Ethereum-Security-Runtime-for-Autonomous-AI-Agents",
+        "AI-Powered-DeFi-Yield-Optimizer-DeFAI"
+      ]
+    },
+    {
+      "title": "Cross-chain execution and finality",
+      "related_repositories": [
+        "RestakePilot-AI",
+        "AgentShield-Ethereum-Security-Runtime-for-Autonomous-AI-Agents"
+      ]
+    },
+    {
+      "title": "Commerce and domain assistants",
+      "related_repositories": [
+        "NovaCart-AIAssistant",
+        "ai-powered-customer-support-agent",
+        "CRM_Lead_Qualifier_Agent_Principal_Plus",
+        "DreamForceServiceAgent",
+        "JP-Morgan-Chase-Connect-Coach-Prototype",
+        "brandflow-ai",
+        "AI-Driven-Legal-Document-Analyzer"
+      ]
+    },
+    {
+      "title": "Media generation and collaboration",
+      "related_repositories": [
+        "CineVerse-Agentic-Entertainment-OS",
+        "ai-image-generation-platform",
+        "AI-Content-Marketing-Assistant",
+        "LifeCanvasOS",
+        "lifecanvas-studio"
+      ]
+    },
+    {
+      "title": "Principal architecture capstone",
+      "related_repositories": [
+        "enterprise-multi-agent-ai-platform",
+        "NVIDIA-Autonomous-AI-Engineer-Platform",
+        "AgentShield-Ethereum-Security-Runtime-for-Autonomous-AI-Agents",
+        "Enterprise-LLM-Gateway-AI-Control-Plane",
+        "AI-Finance-Assistant"
+      ]
+    }
+  ]
+}
