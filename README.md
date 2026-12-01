@@ -72,7 +72,7 @@ Enter three progressively advanced learning realms: a futuristic distributed-sys
 
 ![Actual Repo Quest gameplay](docs/screenshots/repo-quest.png)
 
-Explore six specialist worlds representing the engineering patterns of the [suhasagg AI portfolio](https://github.com/suhasagg). Missions combine system-design theory with project-specific references and code-reading examples. A searchable Repository Codex maps concepts to related repositories. Learn how to move beyond a simple chatbot into robust, tool-using, stateful and governed AI systems.
+Explore six specialist worlds representing AI engineering patterns . Missions combine system-design theory with project-specific references and code-reading examples. A searchable Repository Codex maps concepts to related repositories. Learn how to move beyond a simple chatbot into robust, tool-using, stateful and governed AI systems.
 
 **What you learn:** LangGraph orchestration, reducers, Send/Command, specialist graphs, evaluator loops, knowledge provenance, memory lifecycle, MCP/A2A, model gateways, durable execution, zero trust, behavior monitoring and safe blockchain proposals.
 
