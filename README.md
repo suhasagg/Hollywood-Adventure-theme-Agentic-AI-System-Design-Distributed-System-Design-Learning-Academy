@@ -245,27 +245,7 @@ python scripts/verify.py
 
 Node.js is needed only for the optional JavaScript syntax validation, not to play. Python's standard library is sufficient for the build script. Browser tests in the original source trees require Playwright and Chromium (their scripts use `/usr/bin/chromium`; adapt that path for your machine).
 
-## GitHub and GitHub Pages
-
-Suggested repository name: `hollywood-adventure-ai-academy`. Suggested description: **Hollywood-inspired 3D adventure games for mastering System Design, Generative AI and Agentic AI Architecture — three offline campaigns, practical missions, architecture bosses and portfolio-grounded lessons.**
-
-The archive includes user-supplied character artwork with unverified distribution rights. Start with a private repository. Review [ASSET_RIGHTS.md](ASSET_RIGHTS.md) before making it public, sharing screenshots or enabling GitHub Pages. No repository is automatically created or published by this package.
-
-```bash
-git init -b main
-git add .
-git commit -m "Add Hollywood Adventure AI Academy with three learning games"
-# Create a private empty repository in your GitHub account first.
-git remote add origin https://github.com/YOUR-USERNAME/hollywood-adventure-ai-academy.git
-git push -u origin main
-```
-
-After clearing rights, for a repository that supports GitHub Pages: open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, and save. Once Pages reports successful deployment, open its displayed URL. The launcher uses relative paths, so it works under a project subdirectory. Pages availability and access depend on repository visibility and account configuration. The included CI workflow validates code; it does not publish anything automatically.
-
-## Testing and limitations
-
-The existing campaigns were tested with a Chromium page harness during their respective creation sessions. This suite adds link, asset, standalone-build and JavaScript syntax checks; see [validation notes](docs/VALIDATION.md). The included screenshots show actual game frames, not photorealistic concept art. Continuous gameplay, all hardware configurations, GPU performance and fresh direct-file launches are not comprehensively verified. Labs, quizzes and architecture checks are curated offline simulations, not live deployments, actual financial operations or automatic evaluations of open-ended system-design answers.
 
 ## Attribution and distribution
 
-This is an independent educational game collection. The portfolio links refer to their respective repositories; no affiliation with Hollywood studios, celebrities, Sonic rights holders or companies mentioned in project names is implied. User-supplied artwork and character likenesses require appropriate authorization before public or commercial distribution. See [ASSET_RIGHTS.md](ASSET_RIGHTS.md). No open-source license is assigned to third-party artwork by this package.
+This is an independent educational game collection. The portfolio links refer to their respective repositories; no affiliation with Hollywood studios, celebrities, Sonic rights holders or companies mentioned in project names is implied. User-supplied artwork and character likenesses require appropriate authorization before public or commercial distribution. No open-source license is assigned to third-party artwork by this package.
